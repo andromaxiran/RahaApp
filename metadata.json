@@ -1,0 +1,6 @@
+{
+  "name": "رَها",
+  "description": "اپلیکیشن فارسی و خلاقانه مدیریت خشم و آرامش ذهن با تمرین‌های تعاملی، پیام روز و دفترچه محلی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

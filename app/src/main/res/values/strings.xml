@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">رَها</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_exercises">تمرین‌ها</string>
+    <string name="nav_journal">دفترچه</string>
+    <string name="daily_message_badge">پیام آرامش امروز</string>
+    <string name="daily_message_next">پیام بعدی</string>
+    <string name="daily_message_save">ذخیره پیام</string>
+    <string name="daily_message_saved">ذخیره شد</string>
+    <string name="checkin_title">الان شدت خشمت چقدره؟</string>
+    <string name="checkin_save">ثبت حال‌وهوا</string>
+    <string name="exercises_title">باغ تمرین‌های تعاملی</string>
+    <string name="journal_title">دفترچه رهایی</string>
+    <string name="back_cd">بازگشت</string>
+</resources>
